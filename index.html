@@ -149,8 +149,7 @@
     <h1>Sweet Magnolia <em>Juice Co</em></h1>
     <p class="sub">Dallas, TX</p>
     <div class="notice">
-      <strong>Orders close every Tuesday at 8 PM.</strong><br>
-      This week: Pickup only · Wednesday July 15, 6–8 PM · Downtown Dallas
+      This week: Pickup only · Saturday July 25 or Tuesday July 28, 6–8 PM · Downtown Dallas
     </div>
   </div>
 </div>
@@ -290,9 +289,17 @@
       <div class="pickup-card">
         <h4>Pickup Day</h4>
         <label class="pickup-option">
-          <input type="radio" name="pickup-day" value="Wednesday July 15 · 6–8 PM · Downtown Dallas" checked onchange="updateSummary()"/>
+          <input type="radio" name="pickup-day" value="Saturday July 25 · 6–8 PM · Downtown Dallas" checked onchange="updateSummary()"/>
           <div class="pickup-option-info">
-            <div class="day">🗓 Wednesday Pickup — July 15</div>
+            <div class="day">🗓 Saturday Pickup — July 25</div>
+            <div class="detail">Downtown Dallas · 6:00 PM – 8:00 PM</div>
+            <div class="detail">📍 Location shared upon order confirmation</div>
+          </div>
+        </label>
+        <label class="pickup-option">
+          <input type="radio" name="pickup-day" value="Tuesday July 28 · 6–8 PM · Downtown Dallas" onchange="updateSummary()"/>
+          <div class="pickup-option-info">
+            <div class="day">🗓 Tuesday Pickup — July 28</div>
             <div class="detail">Downtown Dallas · 6:00 PM – 8:00 PM</div>
             <div class="detail">📍 Location shared upon order confirmation</div>
           </div>
